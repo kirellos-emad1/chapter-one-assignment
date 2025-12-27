@@ -1,50 +1,78 @@
-# Welcome to your Expo app 👋
+# Task Manager App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and beautiful React Native task management application built with Expo.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Add Task** - Create new tasks with a description
+- **Mark Complete** - Toggle tasks between complete/incomplete with visual feedback
+- **Delete Task** - Remove tasks with confirmation alert
+- **Task List** - View all tasks in a scrollable list
+- **Haptic Feedback** - Tactile feedback for interactions
 
-   ```bash
-   npm install
-   ```
+## Getting Started
 
-2. Start the app
+### Prerequisites
 
-   ```bash
-   npx expo start
-   ```
+- Node.js (v18+)
+- npm or yarn
+- Expo CLI
+- iOS Simulator / Android Emulator / Expo Go app
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation
 
 ```bash
-npm run reset-project
+# Clone the repository
+git clone <repository-url>
+cd chapter-one-assignment
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Running the App
 
-## Learn more
+```bash
+# Start Expo
+npm start
 
-To learn more about developing your project with Expo, look at the following resources:
+# Run on Android
+npm run android
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# Run on iOS
+npm run ios
 
-## Join the community
+# Run on Web
+npm run web
+```
 
-Join our community of developers creating universal apps.
+## Project Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
+├── app/
+│   ├── index.tsx #HomeScreen
+│   └── _layout.tsx        # Root layout
+├── components/
+│   ├── tasks/             # Task-related components
+│   └── ui/                # Reusable UI components
+├── assets/styles/         # StyleSheet files
+└── types/                 # TypeScript types
+```
+
+
+
+## State Management
+
+This version use only useState for state mangement passing props from the main screen to all the children components
+
+## Screenshots
+
+The app features:
+
+- Clean, modern UI with smooth animations
+- Visual distinction for completed tasks (strikethrough, muted colors)
+- Progress tracking with completion statistics
+- Responsive design for all screen sizes
